@@ -74,3 +74,17 @@ fresh keys, for the addresses in your `.env`.
 permitted.
 
 Copyright NebuSec.
+
+> [!CAUTION]
+> ## Research and authorized use only
+>
+> ArtexPot is a security research project designed for controlled environments. Use it only on systems, agents,
+> containers, networks, and infrastructure that you own or have explicit permission to test. **Do not deploy or
+> use this project to access, compromise, disrupt, or execute code on another person's machine or services without
+> authorization.** Unauthorized use may be illegal and unethical.
+>
+> You are solely responsible for how you use this project and for complying with all applicable laws, regulations,
+> and agreements. By using ArtexPot, you assume all risks and consequences arising from its use or misuse. To the
+> maximum extent permitted by law, the authors and contributors provide this project "as is," without warranties,
+> and disclaim liability for any damage, data loss, service interruption, legal consequences, or other harm resulting
+> from its use or misuse.
